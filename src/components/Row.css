@@ -1,0 +1,68 @@
+.row {
+  margin-left: 4%;
+  margin-top: 36px;
+  color: whitesmoke;
+}
+
+.row h2 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* ROW CONTAINER */
+.row_posters {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 34px;
+  scroll-behavior: smooth;
+}
+
+.row_posters::-webkit-scrollbar {
+  display: none;
+}
+.row_poster {
+  background: linear-gradient(
+    180deg,
+    #1a1a1a,
+    #000
+  );
+}
+
+
+/* 🎬 FULL HORIZONTAL CARD */
+.row_poster {
+  flex: 0 0 auto;
+  width: 360px;
+  height: 202px;               /* 16:9 */
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #111;
+  object-fit: contain;         /* 🔥 NO CUTTING */
+  padding: 6px;                /* BREATHING SPACE */
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* HOVER */
+.row_poster:hover {
+  transform: scale(1.08);
+  z-index: 10;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.85);
+}
+
+
+/* 📱 MOBILE */
+
+@media (max-width: 768px) {
+  .row_poster {
+    width: 240px;
+    height: 135px;
+    padding: 4px;
+  }
+
+  .row_poster:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,48 @@
+.banner {
+  height: 100vh; /* FULL SCREEN */
+  background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.2),
+      rgba(0, 0, 0, 0.9)
+    ),
+    url("https://image.tmdb.org/t/p/original/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg")
+      center/cover no-repeat;
+  position: relative;
+}
+
+.banner_content {
+  padding-top: 35vh;
+  padding-left: 4%;
+  color: white;
+  max-width: 600px;
+}
+
+.banner_content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.banner_content p {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.banner_buttons {
+  margin-top: 20px;
+}
+
+.banner_buttons button {
+  padding: 10px 28px;
+  margin-right: 10px;
+  background-color: rgba(51, 51, 51, 0.6);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.banner_buttons button:hover {
+  background-color: white;
+  color: black;
+}
